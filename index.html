@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Elsie ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    /* Animated gradient background */
+    body {
+      background: linear-gradient(-45deg, #ff4e78, #ff9a9e, #fad0c4, #ffdde1);
+      background-size: 400% 400%;
+      animation: gradient 10s ease infinite;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      margin-top: 40px;
+    }
+
+    h1 {
+      font-size: 45px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h2 {
+      font-size: 26px;
+    }
+
+    p {
+      font-size: 20px;
+      width: 75%;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    /* PHOTO STYLE */
+    .photo {
+      margin-top: 25px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid white;
+      box-shadow: 0 0 40px rgba(255,255,255,0.9);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .heart {
+      font-size: 45px;
+      animation: heartbeat 1s infinite;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 14px 28px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      background: white;
+      color: #ff4e78;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ffe6ec;
+    }
+
+    #message {
+      display: none;
+      font-size: 22px;
+      margin-top: 20px;
+      animation: fadeIn 2s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🎉 Happy Birthday, Elsie! 🎉</h1>
+    <h2>My Beautiful Queen ❤️</h2>
+
+    <!-- HER PHOTO -->
+    <img src="elsie.jpg" alt="Elsie" class="photo">
+
+    <p>
+      Elsie 💕 You light up my world in ways I can’t explain.  
+      Every moment with you is a blessing, and I’m so lucky to have you.
+    </p>
+
+    <p>
+      On your special day, I just want you to know how much you mean to me.  
+      You deserve all the love, happiness, and joy in the world 🌍💖
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="showMessage()">Click for a Surprise 💌</button>
+
+    <p id="message">
+      I love you more than words can say, Elsie 💖  
+      Happy Birthday my love 🎂❤️
+    </p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
